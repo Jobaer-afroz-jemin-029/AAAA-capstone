@@ -1,0 +1,74 @@
+{
+  "Drosophila_1": {
+    "w_cent32": 1.0,
+    "w_loc32": 0.0,
+    "w_fed32": 0.0,
+    "fg_th": 0.45,
+    "seed_th": 0.36,
+    "min_dist": 11,
+    "h_max": 0.06,
+    "min_vox": 40,
+    "dist_sigma": 0.9,
+    "alpha_bnd": 0.5
+  },
+  "Drosophila_2": {
+    "w_cent32": 0.5,
+    "w_loc32": 0.5,
+    "w_fed32": 0.0,
+    "fg_th": 0.48,
+    "seed_th": 0.4,
+    "min_dist": 19,
+    "h_max": 0.09,
+    "min_vox": 40,
+    "dist_sigma": 1.25,
+    "alpha_bnd": 0.6
+  },
+  "MusMusculus_1": {
+    "w_cent32": 0.0,
+    "w_loc32": 0.5,
+    "w_fed32": 0.5,
+    "fg_th": 0.45,
+    "seed_th": 0.36,
+    "min_dist": 11,
+    "h_max": 0.05,
+    "min_vox": 25,
+    "dist_sigma": 0.9,
+    "alpha_bnd": 0.5
+  },
+  "MusMusculus_2": {
+    "w_cent32": 1.0,
+    "w_loc32": 0.0,
+    "w_fed32": 0.0,
+    "fg_th": 0.48,
+    "seed_th": 0.4,
+    "min_dist": 13,
+    "h_max": 0.07500000000000001,
+    "min_vox": 25,
+    "dist_sigma": 1.25,
+    "alpha_bnd": 0.6
+  },
+  "Zebrafish_1": {
+    "w_cent32": 0.25,
+    "w_loc32": 0.5,
+    "w_fed32": 0.25,
+    "fg_th": 0.45,
+    "seed_th": 0.36,
+    "min_dist": 7,
+    "h_max": 0.05,
+    "min_vox": 20,
+    "dist_sigma": 0.9,
+    "alpha_bnd": 0.5
+  },
+  "Zebrafish_2": {
+    "w_cent32": 0.5,
+    "w_loc32": 0.0,
+    "w_fed32": 0.5,
+    "fg_th": 0.45,
+    "seed_th": 0.32,
+    "min_dist": 3,
+    "h_max": 0.04,
+    "min_vox": 12,
+    "dist_sigma": 0.8,
+    "alpha_bnd": 0.5
+  }
+}
