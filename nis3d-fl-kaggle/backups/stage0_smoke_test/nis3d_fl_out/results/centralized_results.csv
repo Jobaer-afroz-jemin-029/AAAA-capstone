@@ -1,0 +1,2 @@
+tag,volume,split,W_F1,W_Prec,W_Recall,W_IoU,W_SEG,n_det,n_det_ignored,n_gt_defined,n_matched,FP,time_s
+Centralized_ResUNet3D,Zebrafish_2,in-image,0.4723118947107028,0.9491017964071856,0.3143801652892562,0.5544543348182654,0.13325113508868883,792,21,2533,737,34,16.5

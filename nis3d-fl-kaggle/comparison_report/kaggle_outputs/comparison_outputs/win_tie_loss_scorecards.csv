@@ -1,0 +1,37 @@
+Comparison,Metric,Mean_A,Mean_B,Mean_Delta,BEAT (>+0.02),TIE (|d|<=0.02),LOSE (<-0.02)
+"Ours EnsV2(6D,32ch) vs Paper BestSup",W-F1,0.8694,0.6648,0.2046,5,0,1
+"Ours EnsV2(6D,32ch) vs Paper BestSup",W-IoU,0.683,0.4293,0.2536,6,0,0
+"Ours EnsV2(6D,32ch) vs Paper BestSup",W-SEG,0.4905,0.2815,0.209,6,0,0
+"Ours Cent32(6A,32ch) vs Paper BestSup",W-F1,0.8694,0.6648,0.2046,5,0,1
+"Ours Cent32(6A,32ch) vs Paper BestSup",W-IoU,0.677,0.4293,0.2476,6,0,0
+"Ours Cent32(6A,32ch) vs Paper BestSup",W-SEG,0.4895,0.2815,0.208,6,0,0
+"Ours Local32(6B,32ch) vs Paper BestSup",W-F1,0.8458,0.6648,0.181,5,0,1
+"Ours Local32(6B,32ch) vs Paper BestSup",W-IoU,0.6667,0.4293,0.2373,5,1,0
+"Ours Local32(6B,32ch) vs Paper BestSup",W-SEG,0.4438,0.2815,0.1623,5,0,1
+"Ours FedPer32(6C,32ch) vs Paper BestSup",W-F1,0.8315,0.6648,0.1667,5,0,1
+"Ours FedPer32(6C,32ch) vs Paper BestSup",W-IoU,0.6497,0.4293,0.2204,5,1,0
+"Ours FedPer32(6C,32ch) vs Paper BestSup",W-SEG,0.4312,0.2815,0.1497,5,0,1
+"Ours EnsV2(6D,32ch) vs MasterNB BestPerVol",W-F1,0.8694,0.7595,0.1099,5,1,0
+"Ours EnsV2(6D,32ch) vs MasterNB BestPerVol",W-IoU,0.683,0.4514,0.2316,6,0,0
+"Ours EnsV2(6D,32ch) vs MasterNB BestPerVol",W-SEG,0.4905,0.296,0.1945,6,0,0
+"Ours Cent32(6A,32ch) vs MasterNB BestPerVol",W-F1,0.8694,0.7595,0.1099,5,1,0
+"Ours Cent32(6A,32ch) vs MasterNB BestPerVol",W-IoU,0.677,0.4514,0.2256,6,0,0
+"Ours Cent32(6A,32ch) vs MasterNB BestPerVol",W-SEG,0.4895,0.296,0.1935,6,0,0
+"Ours Local32(6B,32ch) vs MasterNB BestPerVol",W-F1,0.8458,0.7595,0.0863,5,1,0
+"Ours Local32(6B,32ch) vs MasterNB BestPerVol",W-IoU,0.6667,0.4514,0.2153,5,0,1
+"Ours Local32(6B,32ch) vs MasterNB BestPerVol",W-SEG,0.4438,0.296,0.1478,5,1,0
+"Ours FedPer32(6C,32ch) vs MasterNB BestPerVol",W-F1,0.8315,0.7595,0.072,5,1,0
+"Ours FedPer32(6C,32ch) vs MasterNB BestPerVol",W-IoU,0.6497,0.4514,0.1983,5,0,1
+"Ours FedPer32(6C,32ch) vs MasterNB BestPerVol",W-SEG,0.4312,0.296,0.1351,5,1,0
+ABLAT: Cent 32ch(6A) vs Cent 24ch(4A),W-F1,0.8694,0.8034,0.066,4,2,0
+ABLAT: Cent 32ch(6A) vs Cent 24ch(4A),W-IoU,0.677,0.7007,-0.0237,0,4,2
+ABLAT: Cent 32ch(6A) vs Cent 24ch(4A),W-SEG,0.4895,0.4089,0.0806,4,2,0
+ABLAT: FedPer 32ch(6C) vs FedPer 24ch R14(5B),W-F1,0.8315,0.7995,0.032,4,2,0
+ABLAT: FedPer 32ch(6C) vs FedPer 24ch R14(5B),W-IoU,0.6497,0.6867,-0.037,1,2,3
+ABLAT: FedPer 32ch(6C) vs FedPer 24ch R14(5B),W-SEG,0.4312,0.3981,0.0331,3,3,0
+ABLAT: FedPer 32ch(6C) vs FedProx(Stage 3),W-F1,0.8315,0.541,0.2905,5,1,0
+ABLAT: FedPer 32ch(6C) vs FedProx(Stage 3),W-IoU,0.6497,0.5926,0.0571,4,0,2
+ABLAT: FedPer 32ch(6C) vs FedProx(Stage 3),W-SEG,0.4312,0.2078,0.2233,6,0,0
+ABLAT: EnsV2 32ch(6D) vs Ens 24ch(5A),W-F1,0.8694,0.8291,0.0403,4,2,0
+ABLAT: EnsV2 32ch(6D) vs Ens 24ch(5A),W-IoU,0.683,0.6783,0.0047,2,3,1
+ABLAT: EnsV2 32ch(6D) vs Ens 24ch(5A),W-SEG,0.4905,0.4299,0.0607,5,1,0

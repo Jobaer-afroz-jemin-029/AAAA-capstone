@@ -1,0 +1,19 @@
+# Secrets & credentials (NEVER commit or share)
+.env
+.env.*
+!.env.example
+kaggle.json
+.kaggle_cfg/
+
+# Downloaded outputs & checkpoints
+outputs/
+*.pth
+*.pt
+*.ckpt
+*.npy
+*.npz
+
+# Python & Jupyter caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

@@ -1,0 +1,8 @@
+Patch script : apply_fix_session1.py
+Patch tag    : session1_cpu_only
+Patch UID    : 20260928_183138_session1_cpu_only_24d6f5
+Description  : Create CPU-only Session-1 preprocessing notebook
+Applied at   : 2026-09-28 18:31:38
+Original file: C:\Users\Acer\OneDrive\Documents\Desktop\New folder\AAAA-capstone\nuclei-segmentation.ipynb
+Backup folder: C:\Users\Acer\OneDrive\Documents\Desktop\New folder\AAAA-capstone\.patch_backups\nuclei-segmentation.ipynb
+Backup file  : C:\Users\Acer\OneDrive\Documents\Desktop\New folder\AAAA-capstone\.patch_backups\nuclei-segmentation.ipynb\nuclei-segmentation.ipynb.bak_20260928_183138_session1_cpu_only

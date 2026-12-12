@@ -1,0 +1,9 @@
+Patch script : apply_fix_add_dataset_cell.py
+Patch tag    : add_dataset_cell
+Patch UID    : 20260928_201745_add_dataset_cell_aa5c01
+Description  : Add Kaggle dataset creation cell (with API creds) to session1 notebook
+Applied at   : 2026-09-28 20:17:45
+Original file: C:\Users\Acer\OneDrive\Documents\Desktop\New folder\AAAA-capstone\nuclei-session1-preprocessing.ipynb
+Backup folder: C:\Users\Acer\OneDrive\Documents\Desktop\New folder\AAAA-capstone\.patch_backups\nuclei-session1-preprocessing.ipynb
+Backup file  : C:\Users\Acer\OneDrive\Documents\Desktop\New folder\AAAA-capstone\.patch_backups\nuclei-session1-preprocessing.ipynb\nuclei-session1-preprocessing.ipynb.bak_20260928_201745_add_dataset_cell
+Result: ALL PATCHES OK

@@ -1,0 +1,8 @@
+Patch script : apply_fix_cpu_safe.py
+Patch tag    : cpu_safe_cell4
+Patch UID    : 20260928_184408_cpu_safe_cell4_59c089
+Description  : Make CELL 4 verification GPU-optional (CPU-safe)
+Applied at   : 2026-09-28 18:44:08
+Original file: C:\Users\Acer\OneDrive\Documents\Desktop\New folder\AAAA-capstone\nuclei-session1-preprocessing.ipynb
+Backup folder: C:\Users\Acer\OneDrive\Documents\Desktop\New folder\AAAA-capstone\.patch_backups\nuclei-session1-preprocessing.ipynb
+Backup file  : C:\Users\Acer\OneDrive\Documents\Desktop\New folder\AAAA-capstone\.patch_backups\nuclei-session1-preprocessing.ipynb\nuclei-session1-preprocessing.ipynb.bak_20260928_184408_cpu_safe_cell4

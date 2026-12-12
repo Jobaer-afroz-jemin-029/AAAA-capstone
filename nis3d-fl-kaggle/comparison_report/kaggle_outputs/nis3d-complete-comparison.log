@@ -1,0 +1,43 @@
+[{"stream_name":"stderr","time":8.325414996,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.325459176,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.325464686,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.325468026,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.966844501,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.966876401,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.966880621,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.966883751,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":15.318985765,"data":"FL Backup Dataset Root    : /kaggle/input/datasets/jobaerafrozjemin/nis3d-fl-results-backup\n"}
+,{"stream_name":"stdout","time":15.319023536,"data":"Master Backup Dataset Root: /kaggle/input/datasets/jobaerafrozjemin/nis3d-results-backup-jobaer\n"}
+,{"stream_name":"stdout","time":15.319028465,"data":"Comparison Output Dir     : /kaggle/working/comparison_outputs\n"}
+,{"stream_name":"stdout","time":16.711790245,"data":"Loaded total comparison records: 156 (26 distinct methods x 6 volumes)\n"}
+,{"stream_name":"stdout","time":22.851935862,"data":"Saved all comparison outputs to: /kaggle/working/comparison_outputs\n"}
+,{"stream_name":"stdout","time":22.851971292,"data":"  - COMPARISON_REPORT.md (13,901 bytes)\n"}
+,{"stream_name":"stdout","time":22.851976642,"data":"  - all_methods_full_table.csv (24,126 bytes)\n"}
+,{"stream_name":"stdout","time":22.851981052,"data":"  - fig1_overall_mean_comparison.png (286,095 bytes)\n"}
+,{"stream_name":"stdout","time":22.851984422,"data":"  - fig2a_per_volume_wf1.png (128,933 bytes)\n"}
+,{"stream_name":"stdout","time":22.851986452,"data":"  - fig2b_per_volume_wseg.png (119,109 bytes)\n"}
+,{"stream_name":"stdout","time":22.851988412,"data":"  - fig2c_per_volume_wiou.png (129,637 bytes)\n"}
+,{"stream_name":"stdout","time":22.851990992,"data":"  - fig3_all_methods_heatmap.png (537,180 bytes)\n"}
+,{"stream_name":"stdout","time":22.851993952,"data":"  - fig4a_pareto_frontier.png (264,732 bytes)\n"}
+,{"stream_name":"stdout","time":22.851997152,"data":"  - fig4b_fl_convergence.png (177,044 bytes)\n"}
+,{"stream_name":"stdout","time":22.852000842,"data":"  - grand_mean_comparison.csv (3,248 bytes)\n"}
+,{"stream_name":"stdout","time":22.852004522,"data":"  - per_volume_3way_comparison.csv (1,081 bytes)\n"}
+,{"stream_name":"stdout","time":22.852037092,"data":"  - protocol_audit.csv (1,153 bytes)\n"}
+,{"stream_name":"stdout","time":22.852041462,"data":"  - win_tie_loss_scorecards.csv (2,786 bytes)\n"}
+,{"stream_name":"stderr","time":25.707262659,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":25.707296089,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":25.863915174,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":25.863936054,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":26.553578811,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":26.635597849,"data":"[NbConvertApp] Writing 1511140 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":28.946972255,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":29.560530305,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":29.560572655,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":29.560739045,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":29.560839125,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":29.561038195,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":29.561148995,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":29.561380615,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":29.561579375,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":29.561783945,"data":"[NbConvertApp] Writing 553982 bytes to __results__.html\n"}
+]

@@ -1,0 +1,248 @@
+[{"stream_name":"stderr","time":11.788098216,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.788156086,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.788160782,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.788163579999999,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":12.522074991,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.522120581,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.52212516,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.522127804,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":13.920166167,"data":"@PCT@  1|[--------------------]   1% | Config ready (MODE=FL_ONLY, SPLIT=in-image, FL=fedprox)\n"}
+,{"stream_name":"stdout","time":13.921195205,"data":"MODE=FL_ONLY | SPLIT=in-image | FL=fedprox (mu=0.01) | PART=by_species\n"}
+,{"stream_name":"stdout","time":30.180559593,"data":"PyTorch 2.11.0+cu130 | Device: cuda\n"}
+,{"stream_name":"stdout","time":30.180597771,"data":"  cuda:0 Tesla T4 (15.6 GB)\n"}
+,{"stream_name":"stdout","time":30.180603107,"data":"  cuda:1 Tesla T4 (15.6 GB)\n"}
+,{"stream_name":"stdout","time":37.450343922,"data":"NIS3D_DIR       : /kaggle/input/datasets/mdamirhamzakhan/nis3d12/NIS3D/NIS3D\n"}
+,{"stream_name":"stdout","time":37.450373833,"data":"SPLIT_DIR       : /kaggle/input/datasets/mdamirhamzakhan/nis3d12/NIS3D/suggestive splitting\n"}
+,{"stream_name":"stdout","time":37.450378522,"data":"PATCH_INPUT_DIR : /kaggle/input/datasets/jobaerafrozjemin/nis3d-patches-public\n"}
+,{"stream_name":"stdout","time":37.450382229,"data":"BACKUP_DIR      : /kaggle/input/datasets/jobaerafrozjemin/nis3d-results-backup-jobaer\n"}
+,{"stream_name":"stdout","time":37.450385878,"data":"TRAIN_VOLS (6): ['Drosophila_1', 'Drosophila_2', 'MusMusculus_1', 'MusMusculus_2', 'Zebrafish_1', 'Zebrafish_2']\n"}
+,{"stream_name":"stdout","time":37.450389686,"data":"TEST_VOLS  (6) : ['Drosophila_1', 'Drosophila_2', 'MusMusculus_1', 'MusMusculus_2', 'Zebrafish_1', 'Zebrafish_2']\n"}
+,{"stream_name":"stdout","time":37.450393421,"data":"@PCT@  5|[#-------------------]   5% | Datasets \u0026 GPUs detected\n"}
+,{"stream_name":"stdout","time":37.494302372,"data":"nis3d_metrics.py verified! Sanity check W-F1 = 0.6667\n"}
+,{"stream_name":"stdout","time":37.494342795,"data":"@PCT@  8|[#-------------------]   8% | NIS3D metrics module verified\n"}
+,{"stream_name":"stdout","time":70.557069898,"data":"Train-split normalization stats: {'Drosophila_1': (0.0, 1404.0), 'Drosophila_2': (0.0, 771.0), 'MusMusculus_1': (0.0, 250.0), 'MusMusculus_2': (0.0, 177.0), 'Zebrafish_1': (0.0, 63.0), 'Zebrafish_2': (105.0, 902.0)}\n"}
+,{"stream_name":"stdout","time":81.641840804,"data":"  Prepared Drosophila_1  :  88 train patches (source=nis3d-patches-public)\n"}
+,{"stream_name":"stdout","time":81.641874278,"data":"@PCT@ 10|[##------------------]  10% | Prepared patches \u0026 3D targets (1/6: Drosophila_1)\n"}
+,{"stream_name":"stdout","time":89.552274799,"data":"  Prepared Drosophila_2  :  88 train patches (source=nis3d-patches-public)\n"}
+,{"stream_name":"stdout","time":89.552319406,"data":"@PCT@ 11|[##------------------]  11% | Prepared patches \u0026 3D targets (2/6: Drosophila_2)\n"}
+,{"stream_name":"stdout","time":105.067673031,"data":"  Prepared MusMusculus_1 : 110 train patches (source=nis3d-patches-public)\n"}
+,{"stream_name":"stdout","time":105.067747714,"data":"@PCT@ 13|[##------------------]  13% | Prepared patches \u0026 3D targets (3/6: MusMusculus_1)\n"}
+,{"stream_name":"stdout","time":123.60632933,"data":"  Prepared MusMusculus_2 : 110 train patches (source=nis3d-patches-public)\n"}
+,{"stream_name":"stdout","time":123.606375246,"data":"@PCT@ 15|[###-----------------]  15% | Prepared patches \u0026 3D targets (4/6: MusMusculus_2)\n"}
+,{"stream_name":"stdout","time":153.457632482,"data":"  Prepared Zebrafish_1   : 220 train patches (source=nis3d-patches-public)\n"}
+,{"stream_name":"stdout","time":153.457699569,"data":"@PCT@ 16|[###-----------------]  16% | Prepared patches \u0026 3D targets (5/6: Zebrafish_1)\n"}
+,{"stream_name":"stdout","time":184.05433212,"data":"  Prepared Zebrafish_2   :  76 train patches (source=nis3d-patches-public)\n"}
+,{"stream_name":"stdout","time":184.054377055,"data":"@PCT@ 18|[###-----------------]  18% | Prepared patches \u0026 3D targets (6/6: Zebrafish_2)\n"}
+,{"stream_name":"stdout","time":184.055398828,"data":"All train patches \u0026 padded 3D targets ready in 113.7s\n"}
+,{"stream_name":"stdout","time":184.096215779,"data":"Dataset, NIS3D_ResUNet3D \u0026 Trainer ready.\n"}
+,{"stream_name":"stdout","time":184.132731098,"data":"Sliding window inference \u0026 evaluation pipeline ready.\n"}
+,{"stream_name":"stdout","time":184.149250929,"data":"SKIP Centralized training (MODE = FL_ONLY )\n"}
+,{"stream_name":"stdout","time":184.252677141,"data":"FL Client Partitions (train split only):\n"}
+,{"stream_name":"stdout","time":184.252718452,"data":"  Client_Zebrafish    : ['Zebrafish_1', 'Zebrafish_2'] (296 patches)\n"}
+,{"stream_name":"stdout","time":184.252724869,"data":"  Client_Drosophila   : ['Drosophila_1', 'Drosophila_2'] (176 patches)\n"}
+,{"stream_name":"stdout","time":184.252734375,"data":"  Client_MusMusculus  : ['MusMusculus_1', 'MusMusculus_2'] (220 patches)\n"}
+,{"stream_name":"stdout","time":184.252738068,"data":"\n"}
+,{"stream_name":"stdout","time":184.252741077,"data":"===========================================================================\n"}
+,{"stream_name":"stdout","time":184.252744459,"data":"FEDERATED LEARNING (FEDPROX, rounds=10, local_epochs=2)\n"}
+,{"stream_name":"stdout","time":184.252748079,"data":"===========================================================================\n"}
+,{"stream_name":"stdout","time":184.844657317,"data":"\n"}
+,{"stream_name":"stdout","time":184.844708839,"data":"--- FL Round 1/10 ---\n"}
+,{"stream_name":"stdout","time":245.967711707,"data":"    Epoch 01/2 | train=2.1326 | val=2.1326\n"}
+,{"stream_name":"stdout","time":245.967754662,"data":"@PCT@ 19|[###-----------------]  19% | FL R1/10 Client_Zebrafish (1/2, loss=2.133)\n"}
+,{"stream_name":"stdout","time":291.508995119,"data":"    Epoch 02/2 | train=1.3045 | val=1.3045\n"}
+,{"stream_name":"stdout","time":291.509036563,"data":"@PCT@ 20|[####----------------]  20% | FL R1/10 Client_Zebrafish (2/2, loss=1.305)\n"}
+,{"stream_name":"stdout","time":321.367204971,"data":"    Epoch 01/2 | train=2.3458 | val=2.3458\n"}
+,{"stream_name":"stdout","time":321.367248522,"data":"@PCT@ 22|[####----------------]  22% | FL R1/10 Client_Drosophila (1/2, loss=2.346)\n"}
+,{"stream_name":"stdout","time":349.167317988,"data":"    Epoch 02/2 | train=1.2384 | val=1.2384\n"}
+,{"stream_name":"stdout","time":349.16735607,"data":"@PCT@ 23|[####----------------]  23% | FL R1/10 Client_Drosophila (2/2, loss=1.238)\n"}
+,{"stream_name":"stdout","time":385.669138302,"data":"    Epoch 01/2 | train=2.5189 | val=2.5189\n"}
+,{"stream_name":"stdout","time":385.669181284,"data":"@PCT@ 24|[####----------------]  24% | FL R1/10 Client_MusMusculus (1/2, loss=2.519)\n"}
+,{"stream_name":"stdout","time":420.230578109,"data":"    Epoch 02/2 | train=1.6593 | val=1.6593\n"}
+,{"stream_name":"stdout","time":420.23065667,"data":"@PCT@ 25|[#####---------------]  25% | FL R1/10 Client_MusMusculus (2/2, loss=1.659)\n"}
+,{"stream_name":"stdout","time":420.559737556,"data":"@PCT@ 25|[#####---------------]  25% | FL Round 1/10 complete (loss=1.401)\n"}
+,{"stream_name":"stdout","time":420.605487598,"data":"Round 1 done in 235.9s | mean_client_loss=1.4008\n"}
+,{"stream_name":"stdout","time":420.605526391,"data":"\n"}
+,{"stream_name":"stdout","time":420.605533089,"data":"--- FL Round 2/10 ---\n"}
+,{"stream_name":"stdout","time":467.289634261,"data":"    Epoch 01/2 | train=1.2418 | val=1.2418\n"}
+,{"stream_name":"stdout","time":467.289672562,"data":"@PCT@ 26|[#####---------------]  26% | FL R2/10 Client_Zebrafish (1/2, loss=1.242)\n"}
+,{"stream_name":"stdout","time":513.559222058,"data":"    Epoch 02/2 | train=1.1097 | val=1.1097\n"}
+,{"stream_name":"stdout","time":513.559274553,"data":"@PCT@ 27|[#####---------------]  27% | FL R2/10 Client_Zebrafish (2/2, loss=1.110)\n"}
+,{"stream_name":"stdout","time":541.626731772,"data":"    Epoch 01/2 | train=1.2461 | val=1.2461\n"}
+,{"stream_name":"stdout","time":541.626779878,"data":"@PCT@ 28|[#####---------------]  28% | FL R2/10 Client_Drosophila (1/2, loss=1.246)\n"}
+,{"stream_name":"stdout","time":569.027875957,"data":"    Epoch 02/2 | train=0.9714 | val=0.9714\n"}
+,{"stream_name":"stdout","time":569.027930719,"data":"@PCT@ 30|[######--------------]  30% | FL R2/10 Client_Drosophila (2/2, loss=0.971)\n"}
+,{"stream_name":"stdout","time":604.177157769,"data":"    Epoch 01/2 | train=1.5164 | val=1.5164\n"}
+,{"stream_name":"stdout","time":604.17720428,"data":"@PCT@ 31|[######--------------]  31% | FL R2/10 Client_MusMusculus (1/2, loss=1.516)\n"}
+,{"stream_name":"stdout","time":638.656940911,"data":"    Epoch 02/2 | train=1.3705 | val=1.3705\n"}
+,{"stream_name":"stdout","time":638.65699911,"data":"@PCT@ 32|[######--------------]  32% | FL R2/10 Client_MusMusculus (2/2, loss=1.370)\n"}
+,{"stream_name":"stdout","time":639.173719128,"data":"Evaluating Global FL Model at Round 2 on 2 volume(s)...\n"}
+,{"stream_name":"stdout","time":654.282579887,"data":"  [FL_fedprox_r2 | Zebrafish_2   ] W-F1=0.600 W-Prec=0.974 W-Rec=0.433 W-IoU=0.606 W-SEG=0.200 (14.9s)\n"}
+,{"stream_name":"stdout","time":697.928948648,"data":"  [FL_fedprox_r2 | Drosophila_1  ] W-F1=0.505 W-Prec=0.341 W-Rec=0.970 W-IoU=0.643 W-SEG=0.131 (43.7s)\n"}
+,{"stream_name":"stdout","time":697.928998969,"data":"@PCT@ 32|[######--------------]  32% | FL Round 2/10 complete (loss=1.151)\n"}
+,{"stream_name":"stdout","time":697.969458622,"data":"Round 2 done in 218.4s | mean_client_loss=1.1505\n"}
+,{"stream_name":"stdout","time":697.969490704,"data":"\n"}
+,{"stream_name":"stdout","time":697.969495833,"data":"--- FL Round 3/10 ---\n"}
+,{"stream_name":"stdout","time":744.832043207,"data":"    Epoch 01/2 | train=1.1722 | val=1.1722\n"}
+,{"stream_name":"stdout","time":744.832087954,"data":"@PCT@ 33|[######--------------]  33% | FL R3/10 Client_Zebrafish (1/2, loss=1.172)\n"}
+,{"stream_name":"stdout","time":790.674531992,"data":"    Epoch 02/2 | train=1.0254 | val=1.0254\n"}
+,{"stream_name":"stdout","time":790.674586185,"data":"@PCT@ 34|[######--------------]  34% | FL R3/10 Client_Zebrafish (2/2, loss=1.025)\n"}
+,{"stream_name":"stdout","time":818.766376475,"data":"    Epoch 01/2 | train=1.1093 | val=1.1093\n"}
+,{"stream_name":"stdout","time":818.766419258,"data":"@PCT@ 36|[#######-------------]  36% | FL R3/10 Client_Drosophila (1/2, loss=1.109)\n"}
+,{"stream_name":"stdout","time":846.373006543,"data":"    Epoch 02/2 | train=0.9064 | val=0.9064\n"}
+,{"stream_name":"stdout","time":846.373094565,"data":"@PCT@ 37|[#######-------------]  37% | FL R3/10 Client_Drosophila (2/2, loss=0.906)\n"}
+,{"stream_name":"stdout","time":880.989746223,"data":"    Epoch 01/2 | train=1.4035 | val=1.4035\n"}
+,{"stream_name":"stdout","time":880.989787549,"data":"@PCT@ 38|[#######-------------]  38% | FL R3/10 Client_MusMusculus (1/2, loss=1.403)\n"}
+,{"stream_name":"stdout","time":915.60859918,"data":"    Epoch 02/2 | train=1.2409 | val=1.2409\n"}
+,{"stream_name":"stdout","time":915.608631725,"data":"@PCT@ 39|[#######-------------]  39% | FL R3/10 Client_MusMusculus (2/2, loss=1.241)\n"}
+,{"stream_name":"stdout","time":915.92216038,"data":"@PCT@ 39|[#######-------------]  39% | FL Round 3/10 complete (loss=1.058)\n"}
+,{"stream_name":"stdout","time":915.967806241,"data":"Round 3 done in 218.0s | mean_client_loss=1.0576\n"}
+,{"stream_name":"stdout","time":915.967837946,"data":"\n"}
+,{"stream_name":"stdout","time":915.967842861,"data":"--- FL Round 4/10 ---\n"}
+,{"stream_name":"stdout","time":962.239438504,"data":"    Epoch 01/2 | train=1.0324 | val=1.0324\n"}
+,{"stream_name":"stdout","time":962.23948916,"data":"@PCT@ 40|[########------------]  40% | FL R4/10 Client_Zebrafish (1/2, loss=1.032)\n"}
+,{"stream_name":"stdout","time":1008.467269173,"data":"    Epoch 02/2 | train=0.9542 | val=0.9542\n"}
+,{"stream_name":"stdout","time":1008.467314996,"data":"@PCT@ 41|[########------------]  41% | FL R4/10 Client_Zebrafish (2/2, loss=0.954)\n"}
+,{"stream_name":"stdout","time":1041.969359162,"data":"    Epoch 01/2 | train=1.1214 | val=1.1214\n"}
+,{"stream_name":"stdout","time":1041.969428338,"data":"@PCT@ 42|[########------------]  42% | FL R4/10 Client_Drosophila (1/2, loss=1.121)\n"}
+,{"stream_name":"stdout","time":1069.737378368,"data":"    Epoch 02/2 | train=0.8209 | val=0.8209\n"}
+,{"stream_name":"stdout","time":1069.73743653,"data":"@PCT@ 44|[########------------]  44% | FL R4/10 Client_Drosophila (2/2, loss=0.821)\n"}
+,{"stream_name":"stdout","time":1104.476072483,"data":"    Epoch 01/2 | train=1.2988 | val=1.2988\n"}
+,{"stream_name":"stdout","time":1104.476111635,"data":"@PCT@ 45|[#########-----------]  45% | FL R4/10 Client_MusMusculus (1/2, loss=1.299)\n"}
+,{"stream_name":"stdout","time":1139.011452914,"data":"    Epoch 02/2 | train=1.2139 | val=1.2139\n"}
+,{"stream_name":"stdout","time":1139.011499696,"data":"@PCT@ 46|[#########-----------]  46% | FL R4/10 Client_MusMusculus (2/2, loss=1.214)\n"}
+,{"stream_name":"stdout","time":1139.525332032,"data":"Evaluating Global FL Model at Round 4 on 2 volume(s)...\n"}
+,{"stream_name":"stdout","time":1152.832373185,"data":"  [FL_fedprox_r4 | Zebrafish_2   ] W-F1=0.560 W-Prec=0.980 W-Rec=0.392 W-IoU=0.631 W-SEG=0.185 (13.1s)\n"}
+,{"stream_name":"stdout","time":1194.672701614,"data":"  [FL_fedprox_r4 | Drosophila_1  ] W-F1=0.442 W-Prec=0.286 W-Rec=0.972 W-IoU=0.630 W-SEG=0.110 (41.8s)\n"}
+,{"stream_name":"stdout","time":1194.672748943,"data":"@PCT@ 46|[#########-----------]  46% | FL Round 4/10 complete (loss=0.996)\n"}
+,{"stream_name":"stdout","time":1194.710851721,"data":"Round 4 done in 223.4s | mean_client_loss=0.9963\n"}
+,{"stream_name":"stdout","time":1194.710907606,"data":"\n"}
+,{"stream_name":"stdout","time":1194.710916576,"data":"--- FL Round 5/10 ---\n"}
+,{"stream_name":"stdout","time":1241.49097457,"data":"    Epoch 01/2 | train=0.9651 | val=0.9651\n"}
+,{"stream_name":"stdout","time":1241.49101638,"data":"@PCT@ 47|[#########-----------]  47% | FL R5/10 Client_Zebrafish (1/2, loss=0.965)\n"}
+,{"stream_name":"stdout","time":1287.408407591,"data":"    Epoch 02/2 | train=0.9038 | val=0.9038\n"}
+,{"stream_name":"stdout","time":1287.408453456,"data":"@PCT@ 48|[#########-----------]  48% | FL R5/10 Client_Zebrafish (2/2, loss=0.904)\n"}
+,{"stream_name":"stdout","time":1315.53084147,"data":"    Epoch 01/2 | train=0.9085 | val=0.9085\n"}
+,{"stream_name":"stdout","time":1315.530905972,"data":"@PCT@ 50|[##########----------]  50% | FL R5/10 Client_Drosophila (1/2, loss=0.908)\n"}
+,{"stream_name":"stdout","time":1343.030450674,"data":"    Epoch 02/2 | train=0.7707 | val=0.7707\n"}
+,{"stream_name":"stdout","time":1343.030498093,"data":"@PCT@ 51|[##########----------]  51% | FL R5/10 Client_Drosophila (2/2, loss=0.771)\n"}
+,{"stream_name":"stdout","time":1377.67696962,"data":"    Epoch 01/2 | train=1.2568 | val=1.2568\n"}
+,{"stream_name":"stdout","time":1377.67700823,"data":"@PCT@ 52|[##########----------]  52% | FL R5/10 Client_MusMusculus (1/2, loss=1.257)\n"}
+,{"stream_name":"stdout","time":1412.147981676,"data":"    Epoch 02/2 | train=1.1842 | val=1.1842\n"}
+,{"stream_name":"stdout","time":1412.148037317,"data":"@PCT@ 53|[##########----------]  53% | FL R5/10 Client_MusMusculus (2/2, loss=1.184)\n"}
+,{"stream_name":"stdout","time":1412.460463622,"data":"@PCT@ 53|[##########----------]  53% | FL Round 5/10 complete (loss=0.953)\n"}
+,{"stream_name":"stdout","time":1412.506467712,"data":"Round 5 done in 217.8s | mean_client_loss=0.9529\n"}
+,{"stream_name":"stdout","time":1412.506524233,"data":"\n"}
+,{"stream_name":"stdout","time":1412.5065314,"data":"--- FL Round 6/10 ---\n"}
+,{"stream_name":"stdout","time":1458.755270057,"data":"    Epoch 01/2 | train=0.9398 | val=0.9398\n"}
+,{"stream_name":"stdout","time":1458.755314605,"data":"@PCT@ 54|[##########----------]  54% | FL R6/10 Client_Zebrafish (1/2, loss=0.940)\n"}
+,{"stream_name":"stdout","time":1504.827983803,"data":"    Epoch 02/2 | train=0.8692 | val=0.8692\n"}
+,{"stream_name":"stdout","time":1504.82803326,"data":"@PCT@ 55|[###########---------]  55% | FL R6/10 Client_Zebrafish (2/2, loss=0.869)\n"}
+,{"stream_name":"stdout","time":1532.847627346,"data":"    Epoch 01/2 | train=0.8710 | val=0.8710\n"}
+,{"stream_name":"stdout","time":1532.847740622,"data":"@PCT@ 56|[###########---------]  56% | FL R6/10 Client_Drosophila (1/2, loss=0.871)\n"}
+,{"stream_name":"stdout","time":1560.356912447,"data":"    Epoch 02/2 | train=0.7190 | val=0.7190\n"}
+,{"stream_name":"stdout","time":1560.356952643,"data":"@PCT@ 58|[###########---------]  58% | FL R6/10 Client_Drosophila (2/2, loss=0.719)\n"}
+,{"stream_name":"stdout","time":1595.125238112,"data":"    Epoch 01/2 | train=1.1891 | val=1.1891\n"}
+,{"stream_name":"stdout","time":1595.125278288,"data":"@PCT@ 59|[###########---------]  59% | FL R6/10 Client_MusMusculus (1/2, loss=1.189)\n"}
+,{"stream_name":"stdout","time":1629.535530679,"data":"    Epoch 02/2 | train=1.0916 | val=1.0916\n"}
+,{"stream_name":"stdout","time":1629.535568732,"data":"@PCT@ 60|[############--------]  60% | FL R6/10 Client_MusMusculus (2/2, loss=1.092)\n"}
+,{"stream_name":"stdout","time":1630.061376168,"data":"Evaluating Global FL Model at Round 6 on 2 volume(s)...\n"}
+,{"stream_name":"stdout","time":1643.273703303,"data":"  [FL_fedprox_r6 | Zebrafish_2   ] W-F1=0.568 W-Prec=0.988 W-Rec=0.399 W-IoU=0.592 W-SEG=0.197 (13.0s)\n"}
+,{"stream_name":"stdout","time":1683.873785405,"data":"  [FL_fedprox_r6 | Drosophila_1  ] W-F1=0.523 W-Prec=0.358 W-Rec=0.973 W-IoU=0.615 W-SEG=0.140 (40.7s)\n"}
+,{"stream_name":"stdout","time":1683.873836117,"data":"@PCT@ 60|[############--------]  60% | FL Round 6/10 complete (loss=0.893)\n"}
+,{"stream_name":"stdout","time":1683.91244786,"data":"Round 6 done in 217.4s | mean_client_loss=0.8933\n"}
+,{"stream_name":"stdout","time":1683.912491807,"data":"\n"}
+,{"stream_name":"stdout","time":1683.91249946,"data":"--- FL Round 7/10 ---\n"}
+,{"stream_name":"stdout","time":1730.839775531,"data":"    Epoch 01/2 | train=0.8832 | val=0.8832\n"}
+,{"stream_name":"stdout","time":1730.839813073,"data":"@PCT@ 61|[############--------]  61% | FL R7/10 Client_Zebrafish (1/2, loss=0.883)\n"}
+,{"stream_name":"stdout","time":1776.486693241,"data":"    Epoch 02/2 | train=0.8300 | val=0.8300\n"}
+,{"stream_name":"stdout","time":1776.486745559,"data":"@PCT@ 62|[############--------]  62% | FL R7/10 Client_Zebrafish (2/2, loss=0.830)\n"}
+,{"stream_name":"stdout","time":1804.520951462,"data":"    Epoch 01/2 | train=0.7898 | val=0.7898\n"}
+,{"stream_name":"stdout","time":1804.521004083,"data":"@PCT@ 64|[############--------]  64% | FL R7/10 Client_Drosophila (1/2, loss=0.790)\n"}
+,{"stream_name":"stdout","time":1831.897952431,"data":"    Epoch 02/2 | train=0.6877 | val=0.6877\n"}
+,{"stream_name":"stdout","time":1831.897995908,"data":"@PCT@ 65|[#############-------]  65% | FL R7/10 Client_Drosophila (2/2, loss=0.688)\n"}
+,{"stream_name":"stdout","time":1866.506219869,"data":"    Epoch 01/2 | train=1.0866 | val=1.0866\n"}
+,{"stream_name":"stdout","time":1866.50626044,"data":"@PCT@ 66|[#############-------]  66% | FL R7/10 Client_MusMusculus (1/2, loss=1.087)\n"}
+,{"stream_name":"stdout","time":1900.786025823,"data":"    Epoch 02/2 | train=1.0643 | val=1.0643\n"}
+,{"stream_name":"stdout","time":1900.786066304,"data":"@PCT@ 67|[#############-------]  67% | FL R7/10 Client_MusMusculus (2/2, loss=1.064)\n"}
+,{"stream_name":"stdout","time":1901.108522113,"data":"@PCT@ 67|[#############-------]  67% | FL Round 7/10 complete (loss=0.861)\n"}
+,{"stream_name":"stdout","time":1901.17006828,"data":"Round 7 done in 217.2s | mean_client_loss=0.8607\n"}
+,{"stream_name":"stdout","time":1901.17009823,"data":"\n"}
+,{"stream_name":"stdout","time":1901.170103487,"data":"--- FL Round 8/10 ---\n"}
+,{"stream_name":"stdout","time":1947.655951211,"data":"    Epoch 01/2 | train=0.8363 | val=0.8363\n"}
+,{"stream_name":"stdout","time":1947.656026214,"data":"@PCT@ 68|[#############-------]  68% | FL R8/10 Client_Zebrafish (1/2, loss=0.836)\n"}
+,{"stream_name":"stdout","time":1993.867564937,"data":"    Epoch 02/2 | train=0.7987 | val=0.7987\n"}
+,{"stream_name":"stdout","time":1993.867600011,"data":"@PCT@ 69|[#############-------]  69% | FL R8/10 Client_Zebrafish (2/2, loss=0.799)\n"}
+,{"stream_name":"stdout","time":2021.833226171,"data":"    Epoch 01/2 | train=0.7355 | val=0.7355\n"}
+,{"stream_name":"stdout","time":2021.833261676,"data":"@PCT@ 70|[##############------]  70% | FL R8/10 Client_Drosophila (1/2, loss=0.735)\n"}
+,{"stream_name":"stdout","time":2049.381999031,"data":"    Epoch 02/2 | train=0.6524 | val=0.6524\n"}
+,{"stream_name":"stdout","time":2049.382051944,"data":"@PCT@ 72|[##############------]  72% | FL R8/10 Client_Drosophila (2/2, loss=0.652)\n"}
+,{"stream_name":"stdout","time":2084.013588264,"data":"    Epoch 01/2 | train=1.0918 | val=1.0918\n"}
+,{"stream_name":"stdout","time":2084.013639554,"data":"@PCT@ 73|[##############------]  73% | FL R8/10 Client_MusMusculus (1/2, loss=1.092)\n"}
+,{"stream_name":"stdout","time":2118.402406346,"data":"    Epoch 02/2 | train=1.0252 | val=1.0252\n"}
+,{"stream_name":"stdout","time":2118.402444599,"data":"@PCT@ 74|[##############------]  74% | FL R8/10 Client_MusMusculus (2/2, loss=1.025)\n"}
+,{"stream_name":"stdout","time":2118.926141629,"data":"Evaluating Global FL Model at Round 8 on 2 volume(s)...\n"}
+,{"stream_name":"stdout","time":2132.040506152,"data":"  [FL_fedprox_r8 | Zebrafish_2   ] W-F1=0.605 W-Prec=0.981 W-Rec=0.437 W-IoU=0.606 W-SEG=0.227 (12.9s)\n"}
+,{"stream_name":"stdout","time":2173.558617578,"data":"  [FL_fedprox_r8 | Drosophila_1  ] W-F1=0.525 W-Prec=0.359 W-Rec=0.977 W-IoU=0.646 W-SEG=0.155 (41.6s)\n"}
+,{"stream_name":"stdout","time":2173.558676341,"data":"@PCT@ 74|[##############------]  74% | FL Round 8/10 complete (loss=0.825)\n"}
+,{"stream_name":"stdout","time":2173.598714555,"data":"Round 8 done in 217.6s | mean_client_loss=0.8254\n"}
+,{"stream_name":"stdout","time":2173.598746915,"data":"\n"}
+,{"stream_name":"stdout","time":2173.598751806,"data":"--- FL Round 9/10 ---\n"}
+,{"stream_name":"stdout","time":2220.438242984,"data":"    Epoch 01/2 | train=0.8162 | val=0.8162\n"}
+,{"stream_name":"stdout","time":2220.43828153,"data":"@PCT@ 75|[###############-----]  75% | FL R9/10 Client_Zebrafish (1/2, loss=0.816)\n"}
+,{"stream_name":"stdout","time":2266.244208026,"data":"    Epoch 02/2 | train=0.7855 | val=0.7855\n"}
+,{"stream_name":"stdout","time":2266.244245499,"data":"@PCT@ 76|[###############-----]  76% | FL R9/10 Client_Zebrafish (2/2, loss=0.786)\n"}
+,{"stream_name":"stdout","time":2294.329080414,"data":"    Epoch 01/2 | train=0.7371 | val=0.7371\n"}
+,{"stream_name":"stdout","time":2294.329147206,"data":"@PCT@ 78|[###############-----]  78% | FL R9/10 Client_Drosophila (1/2, loss=0.737)\n"}
+,{"stream_name":"stdout","time":2321.852425217,"data":"    Epoch 02/2 | train=0.6341 | val=0.6341\n"}
+,{"stream_name":"stdout","time":2321.852465085,"data":"@PCT@ 79|[###############-----]  79% | FL R9/10 Client_Drosophila (2/2, loss=0.634)\n"}
+,{"stream_name":"stdout","time":2356.43508417,"data":"    Epoch 01/2 | train=1.0521 | val=1.0521\n"}
+,{"stream_name":"stdout","time":2356.43513899,"data":"@PCT@ 80|[################----]  80% | FL R9/10 Client_MusMusculus (1/2, loss=1.052)\n"}
+,{"stream_name":"stdout","time":2390.814164587,"data":"    Epoch 02/2 | train=0.9840 | val=0.9840\n"}
+,{"stream_name":"stdout","time":2390.814242457,"data":"@PCT@ 81|[################----]  81% | FL R9/10 Client_MusMusculus (2/2, loss=0.984)\n"}
+,{"stream_name":"stdout","time":2391.146672773,"data":"@PCT@ 81|[################----]  81% | FL Round 9/10 complete (loss=0.801)\n"}
+,{"stream_name":"stdout","time":2391.201431041,"data":"Round 9 done in 217.6s | mean_client_loss=0.8012\n"}
+,{"stream_name":"stdout","time":2391.201472867,"data":"\n"}
+,{"stream_name":"stdout","time":2391.201479593,"data":"--- FL Round 10/10 ---\n"}
+,{"stream_name":"stdout","time":2437.727428744,"data":"    Epoch 01/2 | train=0.8041 | val=0.8041\n"}
+,{"stream_name":"stdout","time":2437.727480063,"data":"@PCT@ 82|[################----]  82% | FL R10/10 Client_Zebrafish (1/2, loss=0.804)\n"}
+,{"stream_name":"stdout","time":2484.056689563,"data":"    Epoch 02/2 | train=0.7745 | val=0.7745\n"}
+,{"stream_name":"stdout","time":2484.056727178,"data":"@PCT@ 83|[################----]  83% | FL R10/10 Client_Zebrafish (2/2, loss=0.774)\n"}
+,{"stream_name":"stdout","time":2511.945021979,"data":"    Epoch 01/2 | train=0.7108 | val=0.7108\n"}
+,{"stream_name":"stdout","time":2511.94511996,"data":"@PCT@ 84|[################----]  84% | FL R10/10 Client_Drosophila (1/2, loss=0.711)\n"}
+,{"stream_name":"stdout","time":2539.399017074,"data":"    Epoch 02/2 | train=0.6203 | val=0.6203\n"}
+,{"stream_name":"stdout","time":2539.399055233,"data":"@PCT@ 86|[#################---]  86% | FL R10/10 Client_Drosophila (2/2, loss=0.620)\n"}
+,{"stream_name":"stdout","time":2574.0080284,"data":"    Epoch 01/2 | train=1.0295 | val=1.0295\n"}
+,{"stream_name":"stdout","time":2574.008069228,"data":"@PCT@ 87|[#################---]  87% | FL R10/10 Client_MusMusculus (1/2, loss=1.029)\n"}
+,{"stream_name":"stdout","time":2608.309488539,"data":"    Epoch 02/2 | train=0.9819 | val=0.9819\n"}
+,{"stream_name":"stdout","time":2608.30952737,"data":"@PCT@ 88|[#################---]  88% | FL R10/10 Client_MusMusculus (2/2, loss=0.982)\n"}
+,{"stream_name":"stdout","time":2608.854595798,"data":"Evaluating Global FL Model at Round 10 on 6 volume(s)...\n"}
+,{"stream_name":"stdout","time":2651.035390142,"data":"  [FL_fedprox_r10 | Drosophila_1  ] W-F1=0.498 W-Prec=0.333 W-Rec=0.980 W-IoU=0.650 W-SEG=0.135 (42.0s)\n"}
+,{"stream_name":"stdout","time":2694.980824517,"data":"  [FL_fedprox_r10 | Drosophila_2  ] W-F1=0.192 W-Prec=0.106 W-Rec=0.996 W-IoU=0.506 W-SEG=0.035 (43.8s)\n"}
+,{"stream_name":"stdout","time":2751.116191799,"data":"  [FL_fedprox_r10 | MusMusculus_1 ] W-F1=0.549 W-Prec=0.385 W-Rec=0.954 W-IoU=0.711 W-SEG=0.171 (55.9s)\n"}
+,{"stream_name":"stdout","time":2776.256806773,"data":"  [FL_fedprox_r10 | MusMusculus_2 ] W-F1=0.485 W-Prec=0.333 W-Rec=0.896 W-IoU=0.548 W-SEG=0.138 (25.0s)\n"}
+,{"stream_name":"stdout","time":2919.147370427,"data":"  [FL_fedprox_r10 | Zebrafish_1   ] W-F1=0.920 W-Prec=0.921 W-Rec=0.920 W-IoU=0.609 W-SEG=0.541 (142.7s)\n"}
+,{"stream_name":"stdout","time":2931.805248144,"data":"  [FL_fedprox_r10 | Zebrafish_2   ] W-F1=0.602 W-Prec=0.976 W-Rec=0.435 W-IoU=0.531 W-SEG=0.225 (12.6s)\n"}
+,{"stream_name":"stdout","time":2931.805417278,"data":"@PCT@ 88|[#################---]  88% | FL Round 10/10 complete (loss=0.792)\n"}
+,{"stream_name":"stdout","time":2931.975304033,"data":"Round 10 done in 217.5s | mean_client_loss=0.7922\n"}
+,{"stream_name":"stdout","time":2932.035630881,"data":"=== ALL EXPERIMENT RESULTS (Unseen Test Split, Paper Metrics) ===\n"}
+,{"stream_name":"stdout","time":2932.213324714,"data":"              tag        volume     W_F1   W_Prec  W_Recall    W_IoU    W_SEG   FP\n"}
+,{"stream_name":"stdout","time":2932.21338671,"data":"Federated_FEDPROX  Drosophila_1 0.497581 0.333418  0.980194 0.649633 0.135303 1748\n"}
+,{"stream_name":"stdout","time":2932.213394395,"data":"Federated_FEDPROX  Drosophila_2 0.192375 0.106465  0.996399 0.506338 0.035265 2322\n"}
+,{"stream_name":"stdout","time":2932.213399693,"data":"Federated_FEDPROX MusMusculus_1 0.548909 0.385314  0.953919 0.711343 0.171259 1398\n"}
+,{"stream_name":"stdout","time":2932.213405132,"data":"Federated_FEDPROX MusMusculus_2 0.485121 0.332564  0.896266 0.548205 0.138493  867\n"}
+,{"stream_name":"stdout","time":2932.213409972,"data":"Federated_FEDPROX   Zebrafish_1 0.920183 0.920553  0.919813 0.608937 0.541181  724\n"}
+,{"stream_name":"stdout","time":2932.213415063,"data":"Federated_FEDPROX   Zebrafish_2 0.601578 0.975528  0.434876 0.531165 0.225492   22\n"}
+,{"stream_name":"stdout","time":2933.254957012,"data":"Saved report \u0026 plots under /kaggle/working/nis3d_fl_out/results/\n"}
+,{"stream_name":"stdout","time":2933.255004622,"data":"@PCT@100|[####################] 100% | All experiments, plots, and REPORT.md complete!\n"}
+,{"stream_name":"stderr","time":2938.850128469,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2938.850186953,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2939.090695706,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2939.090751628,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2940.048963154,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":2940.145935183,"data":"[NbConvertApp] Writing 203274 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":2942.747978594,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2943.564968007,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":2943.565040745,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":2943.565476266,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":2943.565743699,"data":"[NbConvertApp] Writing 576610 bytes to __results__.html\n"}
+]

@@ -1,0 +1,2 @@
+tag,volume,split,W_F1,W_Prec,W_Recall,W_IoU,W_SEG,n_det,n_det_ignored,n_gt_defined,n_matched,FP,time_s
+FL_fedprox_r2,Zebrafish_2,in-image,0.5551213735938425,0.978705636743215,0.3874380165289256,0.6155671644709039,0.18206970530488584,954,28,2533,909,17,14.2

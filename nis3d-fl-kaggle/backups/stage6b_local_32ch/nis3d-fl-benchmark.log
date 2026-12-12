@@ -1,0 +1,169 @@
+[{"stream_name":"stderr","time":8.536799784,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.536868041,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.536875295,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.536878847,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.193637684,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.193724729,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.193736212,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.193741028,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":10.35996591,"data":"@PCT@  1|[--------------------]   1% | Config ready (MODE=UPGRADED_LOCAL_32CH, BASE_C=32, SPLIT=in-image, TTA=4flip)\n"}
+,{"stream_name":"stdout","time":10.360882783,"data":"MODE=UPGRADED_LOCAL_32CH | BASE_C=32 | FL=fedprox (mu=0.01, eq=False) | LOSS_W=(bnd=1.5, dist=2.5) | TTA=True(4flip)\n"}
+,{"stream_name":"stdout","time":19.043495698,"data":"PyTorch 2.11.0+cu130 | Device: cuda\n"}
+,{"stream_name":"stdout","time":19.043543561,"data":"  cuda:0 Tesla T4 (15.6 GB)\n"}
+,{"stream_name":"stdout","time":19.043555523,"data":"  cuda:1 Tesla T4 (15.6 GB)\n"}
+,{"stream_name":"stdout","time":31.277670308,"data":"NIS3D_DIR       : /kaggle/input/datasets/mdamirhamzakhan/nis3d12/NIS3D/NIS3D\n"}
+,{"stream_name":"stdout","time":31.277702887,"data":"SPLIT_DIR       : /kaggle/input/datasets/mdamirhamzakhan/nis3d12/NIS3D/suggestive splitting\n"}
+,{"stream_name":"stdout","time":31.277708816,"data":"PATCH_INPUT_DIR : /kaggle/input/datasets/jobaerafrozjemin/nis3d-patches-public\n"}
+,{"stream_name":"stdout","time":31.277713158,"data":"BACKUP_DIR      : /kaggle/input/datasets/jobaerafrozjemin/nis3d-results-backup-jobaer\n"}
+,{"stream_name":"stdout","time":31.277718183,"data":"FL_BACKUP_DIR   : /kaggle/input/nis3d-fl-results-backup\n"}
+,{"stream_name":"stdout","time":31.277723108,"data":"FL_BACKUP_DIR   : /kaggle/input/nis3d-fl-results-backup\n"}
+,{"stream_name":"stdout","time":31.277727856,"data":"TRAIN_VOLS (6): ['Drosophila_1', 'Drosophila_2', 'MusMusculus_1', 'MusMusculus_2', 'Zebrafish_1', 'Zebrafish_2']\n"}
+,{"stream_name":"stdout","time":31.277732473,"data":"TEST_VOLS  (6) : ['Drosophila_1', 'Drosophila_2', 'MusMusculus_1', 'MusMusculus_2', 'Zebrafish_1', 'Zebrafish_2']\n"}
+,{"stream_name":"stdout","time":31.277737078,"data":"@PCT@  5|[#-------------------]   5% | Datasets \u0026 GPUs detected\n"}
+,{"stream_name":"stdout","time":31.308588178,"data":"nis3d_metrics.py verified! Sanity check W-F1 = 0.6667\n"}
+,{"stream_name":"stdout","time":31.30861632,"data":"@PCT@  8|[#-------------------]   8% | NIS3D metrics module verified\n"}
+,{"stream_name":"stdout","time":64.731021147,"data":"Train-split normalization stats: {'Drosophila_1': (0.0, 1404.0), 'Drosophila_2': (0.0, 771.0), 'MusMusculus_1': (0.0, 250.0), 'MusMusculus_2': (0.0, 177.0), 'Zebrafish_1': (0.0, 63.0), 'Zebrafish_2': (105.0, 902.0)}\n"}
+,{"stream_name":"stdout","time":75.679369839,"data":"  Prepared Drosophila_1  :  88 train patches (source=nis3d-patches-public)\n"}
+,{"stream_name":"stdout","time":75.679407457,"data":"@PCT@ 10|[##------------------]  10% | Prepared patches \u0026 3D targets (1/6: Drosophila_1)\n"}
+,{"stream_name":"stdout","time":83.620203939,"data":"  Prepared Drosophila_2  :  88 train patches (source=nis3d-patches-public)\n"}
+,{"stream_name":"stdout","time":83.620250431,"data":"@PCT@ 11|[##------------------]  11% | Prepared patches \u0026 3D targets (2/6: Drosophila_2)\n"}
+,{"stream_name":"stdout","time":98.473858874,"data":"  Prepared MusMusculus_1 : 110 train patches (source=nis3d-patches-public)\n"}
+,{"stream_name":"stdout","time":98.473898378,"data":"@PCT@ 13|[##------------------]  13% | Prepared patches \u0026 3D targets (3/6: MusMusculus_1)\n"}
+,{"stream_name":"stdout","time":116.747079991,"data":"  Prepared MusMusculus_2 : 110 train patches (source=nis3d-patches-public)\n"}
+,{"stream_name":"stdout","time":116.747132951,"data":"@PCT@ 15|[###-----------------]  15% | Prepared patches \u0026 3D targets (4/6: MusMusculus_2)\n"}
+,{"stream_name":"stdout","time":146.22823019,"data":"  Prepared Zebrafish_1   : 220 train patches (source=nis3d-patches-public)\n"}
+,{"stream_name":"stdout","time":146.228264268,"data":"@PCT@ 16|[###-----------------]  16% | Prepared patches \u0026 3D targets (5/6: Zebrafish_1)\n"}
+,{"stream_name":"stdout","time":176.18737498,"data":"  Prepared Zebrafish_2   :  76 train patches (source=nis3d-patches-public)\n"}
+,{"stream_name":"stdout","time":176.187448023,"data":"@PCT@ 18|[###-----------------]  18% | Prepared patches \u0026 3D targets (6/6: Zebrafish_2)\n"}
+,{"stream_name":"stdout","time":176.188913184,"data":"All train patches \u0026 padded 3D targets ready in 111.7s\n"}
+,{"stream_name":"stdout","time":176.236852919,"data":"Dataset, NIS3D_ResUNet3D \u0026 Trainer ready.\n"}
+,{"stream_name":"stdout","time":176.29972989,"data":"Batched TTA Sliding window \u0026 Zero-leakage Calibrator ready.\n"}
+,{"stream_name":"stdout","time":176.321286367,"data":"SKIP Centralized training (MODE = UPGRADED_LOCAL_32CH )\n"}
+,{"stream_name":"stdout","time":176.437347806,"data":"FL Client Partitions (train split only):\n"}
+,{"stream_name":"stdout","time":176.437374557,"data":"  Client_Zebrafish    : ['Zebrafish_1', 'Zebrafish_2'] (296 patches)\n"}
+,{"stream_name":"stdout","time":176.437378839,"data":"  Client_Drosophila   : ['Drosophila_1', 'Drosophila_2'] (176 patches)\n"}
+,{"stream_name":"stdout","time":176.437382199,"data":"  Client_MusMusculus  : ['MusMusculus_1', 'MusMusculus_2'] (220 patches)\n"}
+,{"stream_name":"stdout","time":176.437385433,"data":"\n"}
+,{"stream_name":"stdout","time":176.437388429,"data":"===========================================================================\n"}
+,{"stream_name":"stdout","time":176.437410805,"data":"TRAINING LOCAL-ONLY MODELS (base_c=32, TTA=True, CAL=True)\n"}
+,{"stream_name":"stdout","time":176.437416117,"data":"===========================================================================\n"}
+,{"stream_name":"stdout","time":234.05046951,"data":"    Epoch 01/20 | train=2.3245 | val=1.7328\n"}
+,{"stream_name":"stdout","time":234.050506632,"data":"@PCT@ 19|[###-----------------]  19% | Local Client_Zebrafish (1/20, loss=2.325)\n"}
+,{"stream_name":"stdout","time":279.925530011,"data":"@PCT@ 20|[####----------------]  20% | Local Client_Zebrafish (2/20, loss=1.501)\n"}
+,{"stream_name":"stdout","time":329.573601799,"data":"@PCT@ 21|[####----------------]  21% | Local Client_Zebrafish (3/20, loss=1.337)\n"}
+,{"stream_name":"stdout","time":377.80453833,"data":"    Epoch 04/20 | train=1.2624 | val=1.1862\n"}
+,{"stream_name":"stdout","time":377.804590269,"data":"@PCT@ 22|[####----------------]  22% | Local Client_Zebrafish (4/20, loss=1.262)\n"}
+,{"stream_name":"stdout","time":426.786834192,"data":"@PCT@ 23|[####----------------]  23% | Local Client_Zebrafish (5/20, loss=1.206)\n"}
+,{"stream_name":"stdout","time":475.6486925,"data":"@PCT@ 24|[####----------------]  24% | Local Client_Zebrafish (6/20, loss=1.172)\n"}
+,{"stream_name":"stdout","time":524.624000851,"data":"@PCT@ 25|[#####---------------]  25% | Local Client_Zebrafish (7/20, loss=1.112)\n"}
+,{"stream_name":"stdout","time":573.592152063,"data":"    Epoch 08/20 | train=1.0927 | val=1.0313\n"}
+,{"stream_name":"stdout","time":573.592201779,"data":"@PCT@ 26|[#####---------------]  26% | Local Client_Zebrafish (8/20, loss=1.093)\n"}
+,{"stream_name":"stdout","time":622.420909705,"data":"@PCT@ 27|[#####---------------]  27% | Local Client_Zebrafish (9/20, loss=1.056)\n"}
+,{"stream_name":"stdout","time":671.367787537,"data":"@PCT@ 28|[#####---------------]  28% | Local Client_Zebrafish (10/20, loss=1.034)\n"}
+,{"stream_name":"stdout","time":720.267308745,"data":"@PCT@ 29|[#####---------------]  29% | Local Client_Zebrafish (11/20, loss=1.009)\n"}
+,{"stream_name":"stdout","time":769.078228808,"data":"    Epoch 12/20 | train=0.9864 | val=0.9525\n"}
+,{"stream_name":"stdout","time":769.078275487,"data":"@PCT@ 30|[######--------------]  30% | Local Client_Zebrafish (12/20, loss=0.986)\n"}
+,{"stream_name":"stdout","time":817.837823954,"data":"@PCT@ 31|[######--------------]  31% | Local Client_Zebrafish (13/20, loss=0.971)\n"}
+,{"stream_name":"stdout","time":866.876369565,"data":"@PCT@ 32|[######--------------]  32% | Local Client_Zebrafish (14/20, loss=0.984)\n"}
+,{"stream_name":"stdout","time":915.635517485,"data":"@PCT@ 33|[######--------------]  33% | Local Client_Zebrafish (15/20, loss=0.951)\n"}
+,{"stream_name":"stdout","time":964.577234267,"data":"    Epoch 16/20 | train=0.9287 | val=0.9037\n"}
+,{"stream_name":"stdout","time":964.577295433,"data":"@PCT@ 34|[######--------------]  34% | Local Client_Zebrafish (16/20, loss=0.929)\n"}
+,{"stream_name":"stdout","time":1013.432230993,"data":"@PCT@ 35|[#######-------------]  35% | Local Client_Zebrafish (17/20, loss=0.924)\n"}
+,{"stream_name":"stdout","time":1062.280766965,"data":"@PCT@ 36|[#######-------------]  36% | Local Client_Zebrafish (18/20, loss=0.925)\n"}
+,{"stream_name":"stdout","time":1111.106072772,"data":"@PCT@ 37|[#######-------------]  37% | Local Client_Zebrafish (19/20, loss=0.914)\n"}
+,{"stream_name":"stdout","time":1159.965452093,"data":"    Epoch 20/20 | train=0.9062 | val=0.8844\n"}
+,{"stream_name":"stdout","time":1159.965493081,"data":"@PCT@ 38|[#######-------------]  38% | Local Client_Zebrafish (20/20, loss=0.906)\n"}
+,{"stream_name":"stdout","time":1333.986337005,"data":"  [Train-Cal Zebrafish_1  ] diam~10.8 min_dist=7 min_vox=20 sig=0.9 -\u003e train W-F1=0.907 W-SEG=0.569\n"}
+,{"stream_name":"stdout","time":1344.879236907,"data":"  [Train-Cal Zebrafish_2  ] diam~6.7 min_dist=3 min_vox=12 sig=0.8 -\u003e train W-F1=0.797 W-SEG=0.364\n"}
+,{"stream_name":"stdout","time":1580.439749996,"data":"  [LocalOnly_32ch_TTA_Cal | Zebrafish_1   ] W-F1=0.939 W-Prec=0.914 W-Rec=0.966 W-IoU=0.644 W-SEG=0.575 FP=830 (235.2s)\n"}
+,{"stream_name":"stdout","time":1580.447095409,"data":"@PCT@ 40|[########------------]  40% | Evaluated Zebrafish_1 (1/2, W-F1=0.939)\n"}
+,{"stream_name":"stdout","time":1595.983356605,"data":"  [LocalOnly_32ch_TTA_Cal | Zebrafish_2   ] W-F1=0.841 W-Prec=0.799 W-Rec=0.888 W-IoU=0.660 W-SEG=0.406 FP=450 (15.4s)\n"}
+,{"stream_name":"stdout","time":1595.994030258,"data":"@PCT@ 43|[########------------]  43% | Evaluated Zebrafish_2 (2/2, W-F1=0.841)\n"}
+,{"stream_name":"stdout","time":1595.995237824,"data":"@PCT@ 43|[########------------]  43% | Finished Local-Only Client_Zebrafish\n"}
+,{"stream_name":"stdout","time":1628.931784241,"data":"    Epoch 01/20 | train=2.7069 | val=1.6182\n"}
+,{"stream_name":"stdout","time":1628.931833006,"data":"@PCT@ 44|[########------------]  44% | Local Client_Drosophila (1/20, loss=2.707)\n"}
+,{"stream_name":"stdout","time":1658.275044858,"data":"@PCT@ 45|[#########-----------]  45% | Local Client_Drosophila (2/20, loss=1.387)\n"}
+,{"stream_name":"stdout","time":1686.909772466,"data":"@PCT@ 46|[#########-----------]  46% | Local Client_Drosophila (3/20, loss=1.245)\n"}
+,{"stream_name":"stdout","time":1715.840452068,"data":"    Epoch 04/20 | train=1.0900 | val=1.0661\n"}
+,{"stream_name":"stdout","time":1715.840500514,"data":"@PCT@ 47|[#########-----------]  47% | Local Client_Drosophila (4/20, loss=1.090)\n"}
+,{"stream_name":"stdout","time":1744.508063739,"data":"@PCT@ 48|[#########-----------]  48% | Local Client_Drosophila (5/20, loss=1.087)\n"}
+,{"stream_name":"stdout","time":1773.105019887,"data":"@PCT@ 49|[#########-----------]  49% | Local Client_Drosophila (6/20, loss=1.022)\n"}
+,{"stream_name":"stdout","time":1801.636487142,"data":"@PCT@ 50|[##########----------]  50% | Local Client_Drosophila (7/20, loss=0.958)\n"}
+,{"stream_name":"stdout","time":1830.142058028,"data":"    Epoch 08/20 | train=0.9048 | val=0.8880\n"}
+,{"stream_name":"stdout","time":1830.142100838,"data":"@PCT@ 51|[##########----------]  51% | Local Client_Drosophila (8/20, loss=0.905)\n"}
+,{"stream_name":"stdout","time":1858.804901465,"data":"@PCT@ 52|[##########----------]  52% | Local Client_Drosophila (9/20, loss=0.882)\n"}
+,{"stream_name":"stdout","time":1887.745958277,"data":"@PCT@ 53|[##########----------]  53% | Local Client_Drosophila (10/20, loss=0.856)\n"}
+,{"stream_name":"stdout","time":1916.317794577,"data":"@PCT@ 54|[##########----------]  54% | Local Client_Drosophila (11/20, loss=0.816)\n"}
+,{"stream_name":"stdout","time":1944.957836666,"data":"    Epoch 12/20 | train=0.8178 | val=0.7886\n"}
+,{"stream_name":"stdout","time":1944.957876256,"data":"@PCT@ 55|[###########---------]  55% | Local Client_Drosophila (12/20, loss=0.818)\n"}
+,{"stream_name":"stdout","time":1973.688994,"data":"@PCT@ 56|[###########---------]  56% | Local Client_Drosophila (13/20, loss=0.815)\n"}
+,{"stream_name":"stdout","time":2002.59704121,"data":"@PCT@ 57|[###########---------]  57% | Local Client_Drosophila (14/20, loss=0.781)\n"}
+,{"stream_name":"stdout","time":2031.5056684,"data":"@PCT@ 58|[###########---------]  58% | Local Client_Drosophila (15/20, loss=0.769)\n"}
+,{"stream_name":"stdout","time":2060.409860367,"data":"    Epoch 16/20 | train=0.7466 | val=0.7495\n"}
+,{"stream_name":"stdout","time":2060.409898526,"data":"@PCT@ 59|[###########---------]  59% | Local Client_Drosophila (16/20, loss=0.747)\n"}
+,{"stream_name":"stdout","time":2089.17142732,"data":"@PCT@ 60|[############--------]  60% | Local Client_Drosophila (17/20, loss=0.745)\n"}
+,{"stream_name":"stdout","time":2117.940040039,"data":"@PCT@ 61|[############--------]  61% | Local Client_Drosophila (18/20, loss=0.737)\n"}
+,{"stream_name":"stdout","time":2146.784356463,"data":"@PCT@ 62|[############--------]  62% | Local Client_Drosophila (19/20, loss=0.734)\n"}
+,{"stream_name":"stdout","time":2175.634622041,"data":"    Epoch 20/20 | train=0.7266 | val=0.7271\n"}
+,{"stream_name":"stdout","time":2175.634684408,"data":"@PCT@ 63|[############--------]  63% | Local Client_Drosophila (20/20, loss=0.727)\n"}
+,{"stream_name":"stdout","time":2235.155777308,"data":"  [Train-Cal Drosophila_1 ] diam~23.1 min_dist=9 min_vox=40 sig=1.25 -\u003e train W-F1=0.805 W-SEG=0.396\n"}
+,{"stream_name":"stdout","time":2293.706264466,"data":"  [Train-Cal Drosophila_2 ] diam~28.1 min_dist=19 min_vox=40 sig=1.25 -\u003e train W-F1=0.804 W-SEG=0.436\n"}
+,{"stream_name":"stdout","time":2376.142738699,"data":"  [LocalOnly_32ch_TTA_Cal | Drosophila_1  ] W-F1=0.857 W-Prec=0.770 W-Rec=0.966 W-IoU=0.704 W-SEG=0.467 FP=258 (82.3s)\n"}
+,{"stream_name":"stdout","time":2376.149059279,"data":"@PCT@ 66|[#############-------]  66% | Evaluated Drosophila_1 (1/2, W-F1=0.857)\n"}
+,{"stream_name":"stdout","time":2459.506068079,"data":"  [LocalOnly_32ch_TTA_Cal | Drosophila_2  ] W-F1=0.869 W-Prec=0.790 W-Rec=0.964 W-IoU=0.729 W-SEG=0.525 FP=71 (83.2s)\n"}
+,{"stream_name":"stdout","time":2459.512511979,"data":"@PCT@ 68|[#############-------]  68% | Evaluated Drosophila_2 (2/2, W-F1=0.869)\n"}
+,{"stream_name":"stdout","time":2459.513391226,"data":"@PCT@ 68|[#############-------]  68% | Finished Local-Only Client_Drosophila\n"}
+,{"stream_name":"stdout","time":2498.390498118,"data":"    Epoch 01/20 | train=2.8944 | val=1.7518\n"}
+,{"stream_name":"stdout","time":2498.390549354,"data":"@PCT@ 69|[#############-------]  69% | Local Client_MusMusculus (1/20, loss=2.894)\n"}
+,{"stream_name":"stdout","time":2534.931789123,"data":"@PCT@ 70|[##############------]  70% | Local Client_MusMusculus (2/20, loss=1.986)\n"}
+,{"stream_name":"stdout","time":2570.453132618,"data":"@PCT@ 71|[##############------]  71% | Local Client_MusMusculus (3/20, loss=1.774)\n"}
+,{"stream_name":"stdout","time":2606.278263773,"data":"    Epoch 04/20 | train=1.6828 | val=1.6068\n"}
+,{"stream_name":"stdout","time":2606.278302115,"data":"@PCT@ 72|[##############------]  72% | Local Client_MusMusculus (4/20, loss=1.683)\n"}
+,{"stream_name":"stdout","time":2641.963118246,"data":"@PCT@ 73|[##############------]  73% | Local Client_MusMusculus (5/20, loss=1.553)\n"}
+,{"stream_name":"stdout","time":2677.668253615,"data":"@PCT@ 74|[##############------]  74% | Local Client_MusMusculus (6/20, loss=1.549)\n"}
+,{"stream_name":"stdout","time":2713.418526048,"data":"@PCT@ 75|[###############-----]  75% | Local Client_MusMusculus (7/20, loss=1.491)\n"}
+,{"stream_name":"stdout","time":2749.166489059,"data":"    Epoch 08/20 | train=1.4669 | val=1.4167\n"}
+,{"stream_name":"stdout","time":2749.166528347,"data":"@PCT@ 76|[###############-----]  76% | Local Client_MusMusculus (8/20, loss=1.467)\n"}
+,{"stream_name":"stdout","time":2784.754865617,"data":"@PCT@ 77|[###############-----]  77% | Local Client_MusMusculus (9/20, loss=1.385)\n"}
+,{"stream_name":"stdout","time":2820.281884026,"data":"@PCT@ 78|[###############-----]  78% | Local Client_MusMusculus (10/20, loss=1.397)\n"}
+,{"stream_name":"stdout","time":2855.783722008,"data":"@PCT@ 79|[###############-----]  79% | Local Client_MusMusculus (11/20, loss=1.384)\n"}
+,{"stream_name":"stdout","time":2891.378162248,"data":"    Epoch 12/20 | train=1.3796 | val=1.3528\n"}
+,{"stream_name":"stdout","time":2891.378228407,"data":"@PCT@ 80|[################----]  80% | Local Client_MusMusculus (12/20, loss=1.380)\n"}
+,{"stream_name":"stdout","time":2926.960722961,"data":"@PCT@ 81|[################----]  81% | Local Client_MusMusculus (13/20, loss=1.413)\n"}
+,{"stream_name":"stdout","time":2962.440990105,"data":"@PCT@ 82|[################----]  82% | Local Client_MusMusculus (14/20, loss=1.296)\n"}
+,{"stream_name":"stdout","time":2997.999507444,"data":"@PCT@ 83|[################----]  83% | Local Client_MusMusculus (15/20, loss=1.288)\n"}
+,{"stream_name":"stdout","time":3033.625011174,"data":"    Epoch 16/20 | train=1.2817 | val=1.2646\n"}
+,{"stream_name":"stdout","time":3033.625046597,"data":"@PCT@ 84|[################----]  84% | Local Client_MusMusculus (16/20, loss=1.282)\n"}
+,{"stream_name":"stdout","time":3069.132961728,"data":"@PCT@ 85|[#################---]  85% | Local Client_MusMusculus (17/20, loss=1.258)\n"}
+,{"stream_name":"stdout","time":3104.704849285,"data":"@PCT@ 86|[#################---]  86% | Local Client_MusMusculus (18/20, loss=1.239)\n"}
+,{"stream_name":"stdout","time":3140.228462787,"data":"@PCT@ 87|[#################---]  87% | Local Client_MusMusculus (19/20, loss=1.261)\n"}
+,{"stream_name":"stdout","time":3175.786209804,"data":"    Epoch 20/20 | train=1.2709 | val=1.2385\n"}
+,{"stream_name":"stdout","time":3175.786270332,"data":"@PCT@ 88|[#################---]  88% | Local Client_MusMusculus (20/20, loss=1.271)\n"}
+,{"stream_name":"stdout","time":3256.023775634,"data":"  [Train-Cal MusMusculus_1] diam~15.8 min_dist=11 min_vox=25 sig=0.9 -\u003e train W-F1=0.746 W-SEG=0.328\n"}
+,{"stream_name":"stdout","time":3310.185718354,"data":"  [Train-Cal MusMusculus_2] diam~18.1 min_dist=13 min_vox=310 sig=0.9 -\u003e train W-F1=0.755 W-SEG=0.333\n"}
+,{"stream_name":"stdout","time":3408.238009299,"data":"  [LocalOnly_32ch_TTA_Cal | MusMusculus_1 ] W-F1=0.771 W-Prec=0.690 W-Rec=0.873 W-IoU=0.680 W-SEG=0.342 FP=360 (97.9s)\n"}
+,{"stream_name":"stdout","time":3408.243182898,"data":"@PCT@ 90|[##################--]  90% | Evaluated MusMusculus_1 (1/2, W-F1=0.771)\n"}
+,{"stream_name":"stdout","time":3451.380243711,"data":"  [LocalOnly_32ch_TTA_Cal | MusMusculus_2 ] W-F1=0.798 W-Prec=0.763 W-Rec=0.836 W-IoU=0.583 W-SEG=0.348 FP=125 (43.1s)\n"}
+,{"stream_name":"stdout","time":3451.551606442,"data":"@PCT@ 93|[##################--]  93% | Evaluated MusMusculus_2 (2/2, W-F1=0.798)\n"}
+,{"stream_name":"stdout","time":3451.552583542,"data":"@PCT@ 93|[##################--]  93% | Finished Local-Only Client_MusMusculus\n"}
+,{"stream_name":"stdout","time":3451.977516065,"data":"=== ALL EXPERIMENT RESULTS (Unseen Test Split, Paper Metrics) ===\n"}
+,{"stream_name":"stdout","time":3451.977555174,"data":"                   tag        volume     W_F1   W_Prec  W_Recall    W_IoU    W_SEG  FP\n"}
+,{"stream_name":"stdout","time":3451.977561976,"data":"LocalOnly_32ch_TTA_Cal   Zebrafish_1 0.939310 0.913915  0.966156 0.644264 0.575013 830\n"}
+,{"stream_name":"stdout","time":3451.977567083,"data":"LocalOnly_32ch_TTA_Cal   Zebrafish_2 0.841397 0.799227  0.888264 0.659730 0.406493 450\n"}
+,{"stream_name":"stdout","time":3451.977572028,"data":"LocalOnly_32ch_TTA_Cal  Drosophila_1 0.856669 0.769574  0.965994 0.703864 0.466955 258\n"}
+,{"stream_name":"stdout","time":3451.977577147,"data":"LocalOnly_32ch_TTA_Cal  Drosophila_2 0.868578 0.790354  0.963986 0.729205 0.524578  71\n"}
+,{"stream_name":"stdout","time":3451.977582203,"data":"LocalOnly_32ch_TTA_Cal MusMusculus_1 0.771104 0.690278  0.873367 0.679780 0.342406 360\n"}
+,{"stream_name":"stdout","time":3451.977586807,"data":"LocalOnly_32ch_TTA_Cal MusMusculus_2 0.798020 0.763258  0.836100 0.583087 0.347545 125\n"}
+,{"stream_name":"stdout","time":3452.478096038,"data":"Saved report \u0026 plots under /kaggle/working/nis3d_fl_out/results/\n"}
+,{"stream_name":"stdout","time":3452.478134642,"data":"@PCT@100|[####################] 100% | All experiments, plots, and REPORT.md complete!\n"}
+,{"stream_name":"stderr","time":3458.282032699,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3458.282080156,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3458.441093847,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3458.44113644,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3459.227296209,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":3459.322208796,"data":"[NbConvertApp] Writing 183905 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":3461.872256747,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3462.813987217,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":3462.814022008,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":3462.81441744,"data":"[NbConvertApp] Writing 787529 bytes to __results__.html\n"}
+]

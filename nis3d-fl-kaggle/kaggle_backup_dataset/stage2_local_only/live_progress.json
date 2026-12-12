@@ -1,0 +1,22 @@
+{
+  "kernel_id": "jobaerafrozjemin/nis3d-fl-benchmark",
+  "status": "complete",
+  "pct": 100,
+  "bar": "####################",
+  "stage": "All experiments, plots, and REPORT.md complete!",
+  "updated_at": "2026-11-26 15:57:54",
+  "recent_logs": [
+    "Saved report & plots under /kaggle/working/nis3d_fl_out/results/",
+    "@PCT@100|[####################] 100% | All experiments, plots, and REPORT.md complete!",
+    "/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'",
+    "  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)",
+    "/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'",
+    "  text = re.sub(r'_', '\\_', text) # Escape underscores in display text",
+    "[NbConvertApp] Converting notebook __notebook__.ipynb to notebook",
+    "[NbConvertApp] Writing 131024 bytes to __notebook__.ipynb",
+    "[NbConvertApp] Converting notebook __notebook__.ipynb to html",
+    "[NbConvertApp] Support files will be in __results___files/",
+    "[NbConvertApp] Making directory __results___files",
+    "[NbConvertApp] Writing 572529 bytes to __results__.html"
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "patch_uid": "20260928_183138_session1_cpu_only_24d6f5",
+      "patch_tag": "session1_cpu_only",
+      "patch_script": "apply_fix_session1.py",
+      "target_file": "C:\\Users\\Acer\\OneDrive\\Documents\\Desktop\\New folder\\AAAA-capstone\\nuclei-segmentation.ipynb",
+      "output_file": "C:\\Users\\Acer\\OneDrive\\Documents\\Desktop\\New folder\\AAAA-capstone\\nuclei-session1-preprocessing.ipynb",
+      "file_type": "jupyter/kaggle",
+      "mode": "APPLY",
+      "timestamp": "2026-09-28 18:31:38",
+      "status": "SUCCESS",
+      "patches": [
+        {
+          "id": 1,
+          "status": "APPLIED",
+          "reason": "backup created"
+        },
+        {
+          "id": 2,
+          "status": "APPLIED",
+          "reason": "created session1 notebook"
+        }
+      ],
+      "backup_folder": "C:\\Users\\Acer\\OneDrive\\Documents\\Desktop\\New folder\\AAAA-capstone\\.patch_backups\\nuclei-segmentation.ipynb",
+      "backup_file": "C:\\Users\\Acer\\OneDrive\\Documents\\Desktop\\New folder\\AAAA-capstone\\.patch_backups\\nuclei-segmentation.ipynb\\nuclei-segmentation.ipynb.bak_20260928_183138_session1_cpu_only",
+      "validation": "PASSED",
+      "rollback": "NOT REQUIRED",
+      "duration_seconds": 0.014,
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "patch_uid": "20260928_184408_cpu_safe_cell4_59c089",
+      "patch_tag": "cpu_safe_cell4",
+      "patch_script": "apply_fix_cpu_safe.py",
+      "target_file": "C:\\Users\\Acer\\OneDrive\\Documents\\Desktop\\New folder\\AAAA-capstone\\nuclei-session1-preprocessing.ipynb",
+      "file_type": "jupyter/kaggle",
+      "mode": "APPLY",
+      "timestamp": "2026-09-28 18:44:08",
+      "status": "SUCCESS",
+      "patches": [
+        {
+          "id": 1,
+          "status": "APPLIED",
+          "reason": "GPU block made CPU-safe"
+        }
+      ],
+      "backup_folder": "C:\\Users\\Acer\\OneDrive\\Documents\\Desktop\\New folder\\AAAA-capstone\\.patch_backups\\nuclei-session1-preprocessing.ipynb",
+      "backup_file": "C:\\Users\\Acer\\OneDrive\\Documents\\Desktop\\New folder\\AAAA-capstone\\.patch_backups\\nuclei-session1-preprocessing.ipynb\\nuclei-session1-preprocessing.ipynb.bak_20260928_184408_cpu_safe_cell4",
+      "validation": "PASSED",
+      "rollback": "NOT REQUIRED",
+      "duration_seconds": 0,
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "patch_uid": "20260928_201745_add_dataset_cell_aa5c01",
+      "patch_tag": "add_dataset_cell",
+      "patch_script": "apply_fix_add_dataset_cell.py",
+      "target_file": "C:\\Users\\Acer\\OneDrive\\Documents\\Desktop\\New folder\\AAAA-capstone\\nuclei-session1-preprocessing.ipynb",
+      "file_type": "jupyter/kaggle",
+      "mode": "APPLY",
+      "timestamp": "2026-09-28 20:17:45",
+      "status": "SUCCESS",
+      "patches": [
+        {
+          "id": 1,
+          "status": "APPLIED",
+          "reason": "backup created"
+        },
+        {
+          "id": 2,
+          "status": "APPLIED",
+          "reason": "cell added"
+        }
+      ],
+      "backup_folder": "C:\\Users\\Acer\\OneDrive\\Documents\\Desktop\\New folder\\AAAA-capstone\\.patch_backups\\nuclei-session1-preprocessing.ipynb",
+      "backup_file": "C:\\Users\\Acer\\OneDrive\\Documents\\Desktop\\New folder\\AAAA-capstone\\.patch_backups\\nuclei-session1-preprocessing.ipynb\\nuclei-session1-preprocessing.ipynb.bak_20260928_201745_add_dataset_cell",
+      "validation": "PASSED",
+      "rollback": "NOT REQUIRED",
+      "duration_seconds": 0.028,
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "patch_uid": "20260928_212327_create_impl_log_c18800",
+      "patch_tag": "create_impl_log",
+      "patch_script": "apply_fix_create_implementation_log.py",
+      "target_file": "C:\\Users\\Acer\\OneDrive\\Documents\\Desktop\\New folder\\AAAA-capstone\\nuclei-session1-preprocessing.ipynb",
+      "file_type": "jupyter/kaggle",
+      "mode": "APPLY",
+      "timestamp": "2026-09-28 21:23:27",
+      "status": "SUCCESS",
+      "patches": [
+        {
+          "id": 1,
+          "status": "APPLIED",
+          "reason": "notebook backup created"
+        },
+        {
+          "id": 2,
+          "status": "APPLIED",
+          "reason": "log created/appended"
+        }
+      ],
+      "backup_folder": "C:\\Users\\Acer\\OneDrive\\Documents\\Desktop\\New folder\\AAAA-capstone\\.patch_backups\\nuclei-session1-preprocessing.ipynb",
+      "backup_file": "C:\\Users\\Acer\\OneDrive\\Documents\\Desktop\\New folder\\AAAA-capstone\\.patch_backups\\nuclei-session1-preprocessing.ipynb\\nuclei-session1-preprocessing.ipynb.bak_20260928_212327_create_impl_log",
+      "validation": "PASSED",
+      "rollback": "NOT REQUIRED",
+      "duration_seconds": 0.013,
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "patch_uid": "20260928_214526_session2_baseline_5e4e59",
+      "patch_tag": "session2_baseline",
+      "patch_script": "apply_fix_session2.py",
+      "target_file": "C:\\Users\\Acer\\OneDrive\\Documents\\Desktop\\New folder\\AAAA-capstone\\nuclei-segmentation.ipynb",
+      "file_type": "jupyter/kaggle",
+      "mode": "APPLY",
+      "timestamp": "2026-09-28 21:45:26",
+      "status": "SUCCESS",
+      "patches": [
+        {
+          "id": 1,
+          "status": "APPLIED",
+          "reason": "backup created"
+        },
+        {
+          "id": 2,
+          "status": "APPLIED",
+          "reason": "batch_size 8->2, min_size 15->30"
+        },
+        {
+          "id": 3,
+          "status": "APPLIED",
+          "reason": "del x wrapped in try/except NameError"
+        },
+        {
+          "id": 4,
+          "status": "APPLIED",
+          "reason": "DIAM_OVERRIDE dict added"
+        }
+      ],
+      "backup_folder": "C:\\Users\\Acer\\OneDrive\\Documents\\Desktop\\New folder\\AAAA-capstone\\.patch_backups\\nuclei-segmentation.ipynb",
+      "backup_file": "C:\\Users\\Acer\\OneDrive\\Documents\\Desktop\\New folder\\AAAA-capstone\\.patch_backups\\nuclei-segmentation.ipynb\\nuclei-segmentation.ipynb.bak_20260928_214526_session2_baseline",
+      "validation": "PASSED",
+      "rollback": "NOT REQUIRED",
+      "duration_seconds": 0.15,
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "patch_uid": "20260928_231501_paper_method_02479a",
+      "patch_tag": "paper_method",
+      "patch_script": "apply_fix_paper_method.py",
+      "target_file": "C:\\Users\\Acer\\OneDrive\\Documents\\Desktop\\New folder\\AAAA-capstone\\nuclei-segmentation.ipynb",
+      "file_type": "jupyter_notebook",
+      "mode": "APPLY",
+      "timestamp": "2026-09-28T23:15:01",
+      "status": "SUCCESS",
+      "patches": [
+        {
+          "id": 1,
+          "status": "APPLIED",
+          "reason": "paper 3-plane method"
+        }
+      ],
+      "backup_folder": "C:\\Users\\Acer\\OneDrive\\Documents\\Desktop\\New folder\\AAAA-capstone\\.patch_backups",
+      "backup_file": "C:\\Users\\Acer\\OneDrive\\Documents\\Desktop\\New folder\\AAAA-capstone\\.patch_backups\\nuclei-segmentation.ipynb.bak_20260928_231501_paper_method",
+      "validation": "PASSED",
+      "rollback": "NOT REQUIRED",
+      "duration_seconds": 0.072,
+      "warnings": [],
+      "errors": []
+    }
+  ]
+}

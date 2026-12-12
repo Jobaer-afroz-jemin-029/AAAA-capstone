@@ -1,0 +1,9 @@
+Patch script     : apply_fix_paper_method.py
+Patch tag        : paper_method
+Patch UID        : 20260928_231501_paper_method_02479a
+Description      : Implement paper's Cellpose methodology (3-plane 2D inference for nuclei; chunked 3D for cyto) inside CELL 8 RUNNER. StarDist z-downsample preserved.
+Applied at       : 2026-09-28T23:15:01
+Original file    : C:\Users\Acer\OneDrive\Documents\Desktop\New folder\AAAA-capstone\nuclei-segmentation.ipynb
+Backup folder    : C:\Users\Acer\OneDrive\Documents\Desktop\New folder\AAAA-capstone\.patch_backups
+Backup file      : C:\Users\Acer\OneDrive\Documents\Desktop\New folder\AAAA-capstone\.patch_backups\nuclei-segmentation.ipynb.bak_20260928_231501_paper_method
+Result: ALL PATCHES OK

@@ -1,0 +1,8 @@
+Patch script : apply_fix_session2.py
+Patch tag    : session2_baseline
+Patch UID    : 20260928_214526_session2_baseline_5e4e59
+Description  : Fix BUG-1/2/3 in TASK 2 - CELL 8 of nuclei-segmentation.ipynb
+Applied at   : 2026-09-28 21:45:26
+Original file: C:\Users\Acer\OneDrive\Documents\Desktop\New folder\AAAA-capstone\nuclei-segmentation.ipynb
+Backup folder: C:\Users\Acer\OneDrive\Documents\Desktop\New folder\AAAA-capstone\.patch_backups\nuclei-segmentation.ipynb
+Backup file  : C:\Users\Acer\OneDrive\Documents\Desktop\New folder\AAAA-capstone\.patch_backups\nuclei-segmentation.ipynb\nuclei-segmentation.ipynb.bak_20260928_214526_session2_baseline
